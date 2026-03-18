@@ -1,0 +1,11 @@
+C:\Users\Данил\RiderProjects\Digital_Avatar1\Digital_Avatar1\obj\Debug\net9.0\Digital_Avatar1.csproj.AssemblyReference.cache
+C:\Users\Данил\RiderProjects\Digital_Avatar1\Digital_Avatar1\obj\Debug\net9.0\Avalonia\Resources.Inputs.cache
+C:\Users\Данил\RiderProjects\Digital_Avatar1\Digital_Avatar1\obj\Debug\net9.0\Avalonia\resources
+C:\Users\Данил\RiderProjects\Digital_Avatar1\Digital_Avatar1\obj\Debug\net9.0\Digital_Avatar1.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Данил\RiderProjects\Digital_Avatar1\Digital_Avatar1\obj\Debug\net9.0\Digital_Avatar1.AssemblyInfoInputs.cache
+C:\Users\Данил\RiderProjects\Digital_Avatar1\Digital_Avatar1\obj\Debug\net9.0\Digital_Avatar1.AssemblyInfo.cs
+C:\Users\Данил\RiderProjects\Digital_Avatar1\Digital_Avatar1\obj\Debug\net9.0\Digital_Avatar1.csproj.CoreCompileInputs.cache
+C:\Users\Данил\RiderProjects\Digital_Avatar1\Digital_Avatar1\obj\Debug\net9.0\Digital_Avatar1.sourcelink.json
+C:\Users\Данил\RiderProjects\Digital_Avatar1\Digital_Avatar1\obj\Debug\net9.0\Digital_Avatar1.dll
+C:\Users\Данил\RiderProjects\Digital_Avatar1\Digital_Avatar1\obj\Debug\net9.0\refint\Digital_Avatar1.dll
+C:\Users\Данил\RiderProjects\Digital_Avatar1\Digital_Avatar1\obj\Debug\net9.0\Digital_Avatar1.pdb

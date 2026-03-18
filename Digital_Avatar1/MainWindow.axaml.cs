@@ -1,7 +1,7 @@
 using Avalonia.Controls;
 using Avalonia.Interactivity;
 
-namespace Digital_Avatar1;
+namespace AvaloniaApplication1;
 
 public partial class MainWindow : Window
 {
@@ -10,13 +10,34 @@ public partial class MainWindow : Window
         InitializeComponent();
     }
 
-    private void HandleShowSecret(object? sender, RoutedEventArgs e)
+    private void Button_Click_FirstQuestion(object? sender, RoutedEventArgs e)
     {
-        SecretInfo.IsVisible = true;
+        if (Russia.IsChecked.Value &&
+            UK.IsChecked.Value &&
+            France.IsChecked.Value &&
+            !Germany.IsChecked.Value &&
+            !Austria_Hungary.IsChecked.Value &&
+            !Turkey.IsChecked.Value
+           )
+        {
+            FirstResult.Text = "Ответ правильный";
+        }
+        else
+        {
+            FirstResult.Text = "Ответ неверный";
+        }
     }
 
-    private void HandleExit(object? sender, RoutedEventArgs e)
+
+    private void Button_Click_SecondQuestion(object? sender, RoutedEventArgs e)
     {
-        this.Close();
+        if (SecondAnswer988.IsChecked.Value)
+        {
+            SecondResult.Text = "Ответ правильный";
+        }
+        else
+        {
+            SecondResult.Text = "Ответ неверный";
+        }
     }
 }

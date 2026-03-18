@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Digital_Avatar1")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+5deed7f9269b4855ea8feb605b5a5848ed42ef15")]
 [assembly: System.Reflection.AssemblyProductAttribute("Digital_Avatar1")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Digital_Avatar1")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
